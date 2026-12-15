@@ -96,7 +96,7 @@ class Solution {
 }
 
 public class _1043_Partition_Array_for_Maximum_Sum {
-  // Main method to test knightDialer
+  // Main method to test maxSumAfterPartitioning
   public static void main(String[] args) {
     int[] arr = new int[] { 1, 4, 1, 5, 7, 3, 6, 1, 9, 9, 3 };
     int k = 4;
