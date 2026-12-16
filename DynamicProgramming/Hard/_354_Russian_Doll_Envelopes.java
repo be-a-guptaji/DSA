@@ -69,18 +69,14 @@ Result:
 package DynamicProgramming.Hard;
 
 import java.util.Arrays;
+import java.util.Comparator;
 
 // Solution Class
 class Solution {
   // Method to find the maximum number of envelopes you can Russian doll
   public int maxEnvelopes(int[][] envelopes) {
     // Sort the envelopes array
-    Arrays.sort(envelopes, (a, b) -> {
-      if (a[0] == b[0]) {
-        return Integer.compare(b[1], a[1]);
-      }
-      return Integer.compare(a[0], b[0]);
-    });
+    Arrays.sort(envelopes, Comparator.comparingInt((int[] a) -> a[0]).thenComparingInt(a -> a[1]));
 
     // Initialize the dp array
     int[] dp = new int[envelopes.length];
